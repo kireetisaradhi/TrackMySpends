@@ -1,6 +1,6 @@
 const encoder = new TextEncoder();
 const SESSION_COOKIE = '__Host-tms_session';
-const SESSION_LIFETIME_MS = 3 * 60 * 60 * 1000;
+const SESSION_LIFETIME_MS = 48 * 60 * 60 * 1000;
 const COOKIE_LIFETIME_SECONDS = 30 * 24 * 60 * 60;
 
 export function json(data, status = 200, extraHeaders = {}) {
