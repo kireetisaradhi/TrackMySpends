@@ -26,7 +26,7 @@
   "d1_databases": [
     {
       "database_name": "trackmyspends-data",
-      "database_id": "d847ee36-8fe9-4a82-83a8-053936b0838b",
+      "database_id": "a0713bc0-c7e3-416d-a5c4-fe1e13b49b7e",
       "migrations_dir": "migrations",
       "binding": "DB"
     }
