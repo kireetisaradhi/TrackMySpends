@@ -6,7 +6,9 @@
   "assets": {
     "directory": "./",
     "binding": "ASSETS",
-    "run_worker_first": ["/api/*"]
+    "run_worker_first": [
+      "/api/*"
+    ]
   },
   "ai": {
     "binding": "AI"
@@ -19,6 +21,14 @@
         "limit": 8,
         "period": 60
       }
+    }
+  ],
+  "d1_databases": [
+    {
+      "database_name": "trackmyspends-data",
+      "database_id": "d847ee36-8fe9-4a82-83a8-053936b0838b",
+      "migrations_dir": "migrations",
+      "binding": "DB"
     }
   ]
 }
