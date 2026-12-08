@@ -15,7 +15,7 @@ async function sha256(value) { return encodeBase64(await crypto.subtle.digest('S
 export async function hashPassword(password, saltText) {
   const salt = saltText ? decodeBase64(saltText) : crypto.getRandomValues(new Uint8Array(16));
   const key = await crypto.subtle.importKey('raw', encoder.encode(password), 'PBKDF2', false, ['deriveBits']);
-  const bits = await crypto.subtle.deriveBits({ name: 'PBKDF2', salt, iterations: 210000, hash: 'SHA-256' }, key, 256);
+  const bits = await crypto.subtle.deriveBits({ name: 'PBKDF2', salt, iterations: 100000, hash: 'SHA-256' }, key, 256);
   return { salt: encodeBase64(salt), hash: encodeBase64(bits) };
 }
 export function equalText(a, b) { if (typeof a !== 'string' || typeof b !== 'string' || a.length !== b.length) return false; let mismatch = 0; for (let i = 0; i < a.length; i++) mismatch |= a.charCodeAt(i) ^ b.charCodeAt(i); return mismatch === 0; }
